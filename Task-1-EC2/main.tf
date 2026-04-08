@@ -1,7 +1,5 @@
 provider "aws" {
   region = "us-east-1"
-  access_key = "AKIAREOTBQDPVAQQXHZB"
-  secret_key = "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"
 }
 
 data "aws_ami" "latest_amazon_linux" {
