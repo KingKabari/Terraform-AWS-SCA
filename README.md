@@ -1,30 +1,22 @@
-# SCA-DevOps-Engineering
-This repo contains my personal task submissions and projects for **SCA DevOps Menteeship Program**
+# Terraform AWS Infrastructure Assignment
+**Student Name:** Kabari
+**Learning Track:** DevOps
 
-## About
-This repo tracks my progress as I learn and practice core DevOps concepts through hands-on tasks and exercises.
+## Project Overview
+This repository contains a multi-task assignment demonstrating Infrastructure as Code (IaC) using Terraform to provision AWS resources.
 
-## What I'm Learning
-- Linux command line (CLI)
-- Bash scripting
-- System processes and job control
-- Networking basics (ports, services)
-- Web servers (NGINX)
+## Project Structure
+Each task is contained in its own directory with its own configuration and documentation:
 
-## Repository Structure
-- `cli/` – command line exercises  
-- `scripts/` – bash scripting tasks  
-- `nginx/` – web server configurations  
+1. **[Task-1-EC2](./Task-1-EC2):** Provisioning a standalone EC2 instance (t3.micro) with specific tags.
+2. **[Task-2-S3](./Task-2-S3):** Creating a globally unique S3 bucket with versioning enabled for backups.
+3. **[Task-3-SecurityGroup](./Task-3-SecurityGroup):** Building a firewall to allow HTTP (80) and restricted SSH (22) access.
+4. **[Task-4-VPC](./Task-4-VPC):** Provisioning a custom VPC network, including subnets, an Internet Gateway, and route tables.
+5. **[Task-5-AppDeployment](./Task-5-AppDeployment):** (Current) Deploying an EC2 instance inside the custom VPC created in Task 4.
 
-## Purpose
-The goal of this repository is to:
-- Practice DevOps fundamentals
-- Build consistency through daily tasks
-- Document my learning journey
-
-## Note
-This is a learning repository, so some implementations may be basic or improved over time.
-
----
-
-**Author:** Kabari
+## How to Run
+1. Navigate to any task folder.
+2. Initialize: \`terraform init\`
+3. Review: \`terraform plan\`
+4. Deploy: \`terraform apply -auto-approve\`
+5. Cleanup: \`terraform destroy -auto-approve\`
